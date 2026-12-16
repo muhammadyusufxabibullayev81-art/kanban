@@ -1,0 +1,198 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FlowBoard | Workspace</title>
+<link rel="icon" href="https://cdn-icons-png.flaticon.com/512/5065/5065589.png">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="loader-screen" id="loader">
+    <div class="loader-grid"></div>
+    <div class="loader-glow glow-one"></div>
+    <div class="loader-glow glow-two"></div>
+    <div class="loader-content">
+        <div class="loader-logo-wrap">
+            <div class="loader-ring"></div>
+            <div class="loader-logo">F</div>
+        </div>
+        <h1>FLOW<span>BOARD</span></h1>
+        <div class="loader-subtitle">CREATIVE WORKSPACE</div>
+        <p>Loyihalaringiz tayyorlanmoqda...</p>
+        <div class="loader-bars"><span></span><span></span><span></span><span></span><span></span></div>
+        <div class="loader-progress"><div id="progressFill"></div></div>
+        <div class="loader-info">
+            <span id="loadingText">Tizim yuklanmoqda...</span>
+            <strong id="loadingPercent">0%</strong>
+        </div>
+    </div>
+    <div class="loader-bottom">DESIGNED FOR PRODUCTIVITY ✦ 2026</div>
+</div>
+
+<div class="app">
+    <aside class="sidebar">
+        <div class="logo">
+            <div class="logo-icon">F</div>
+            <div>
+                <h2>flowboard<span>.</span></h2>
+                <small>CREATIVE WORKSPACE</small>
+            </div>
+        </div>
+
+        <div class="workspace">
+            <div class="workspace-icon">✦</div>
+            <div>
+                <h4>Creative Studio</h4>
+                <p>Premium workspace</p>
+            </div>
+            <span class="arrow">⌄</span>
+        </div>
+
+        <p class="menu-title">ASOSIY MENYU</p>
+        <nav>
+            <a href="#" class="active"><span>▦</span> Loyihalarim</a>
+            <a href="#board"><span>◷</span> Vazifalarim</a>
+            <a href="#statistics"><span>◉</span> Statistika</a>
+            <a href="#board"><span>▤</span> Ish taxtasi</a>
+        </nav>
+
+        <p class="menu-title">LOYIHALAR</p>
+        <div class="projects">
+            <a href="#"><i class="purple"></i> Veb-sayt dizayni</a>
+            <a href="#"><i class="orange"></i> Mobil ilova</a>
+            <a href="#"><i class="green"></i> Marketing</a>
+            <a href="#"><i class="blue"></i> Brend dizayni</a>
+            <a href="#"><i class="pink"></i> Dashboard UI</a>
+            <a href="#"><i class="cyan"></i> Yangi loyiha</a>
+        </div>
+
+        <button class="add-project" id="sidebarAdd">＋ Yangi ustun yaratish</button>
+
+        <div class="sidebar-bottom">
+            <a href="#">⚙ Sozlamalar</a>
+            <a href="#">ⓘ Yordam markazi</a>
+            <div class="profile">
+                <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=100" alt="Profil">
+                <div>
+                    <h4>Mening profilim</h4>
+                    <p>Administrator</p>
+                </div>
+                <span>•••</span>
+            </div>
+        </div>
+    </aside>
+
+    <main class="main">
+        <header class="topbar">
+            <div class="breadcrumb">
+                <span>Ish maydoni</span>
+                <b>/</b>
+                <strong>Veb-sayt dizayni</strong>
+            </div>
+            <div class="top-actions">
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input id="searchInput" placeholder="Vazifalarni qidirish...">
+                </div>
+                <button class="notification">♧<i></i></button>
+                <img class="top-avatar" src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100" alt="Profil">
+            </div>
+        </header>
+
+        <section class="hero">
+            <div class="hero-decoration"></div>
+            <div class="hero-content">
+                <div class="hero-label"><span></span> HOZIR FAOL</div>
+                <h1>G‘oyalaringizni<br><span>haqiqatga aylantiring.</span></h1>
+                <p>Har bir vazifa, har bir g‘oya va har bir natija — bitta joyda.</p>
+                <div class="hero-members">
+                    <div class="member-stack">
+                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80" alt="">
+                        <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80" alt="">
+                        <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=80" alt="">
+                        <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80" alt="">
+                    </div>
+                    <span>Jamoangiz bilan birga ishlang</span>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="floating-card float-one">
+                    <span>✦</span>
+                    <div><b>24+</b><small>Vazifalar</small></div>
+                </div>
+                <div class="visual-circle">
+                    <div class="circle-inner">F</div>
+                    <div class="orbit orbit-a"></div>
+                    <div class="orbit orbit-b"></div>
+                </div>
+                <div class="floating-card float-two">
+                    <span>✓</span>
+                    <div><b>85%</b><small>Natija</small></div>
+                </div>
+            </div>
+            <button class="hero-add" id="addTaskBtn">＋ Yangi vazifa qo‘shish</button>
+        </section>
+
+        <section class="stats" id="statistics">
+            <div class="stat-card stat-purple">
+                <div class="stat-top"><span>Jami vazifalar</span><div>▦</div></div>
+                <h2 id="totalCount">0</h2>
+                <p>Barcha vazifalar</p>
+                <div class="stat-decoration">01</div>
+            </div>
+            <div class="stat-card stat-orange">
+                <div class="stat-top"><span>Jarayonda</span><div>◷</div></div>
+                <h2 id="progressCount">0</h2>
+                <p>Faol vazifalar</p>
+                <div class="stat-decoration">02</div>
+            </div>
+            <div class="stat-card stat-green">
+                <div class="stat-top"><span>Bajarildi</span><div>✓</div></div>
+                <h2 id="doneCount">0</h2>
+                <p>Yakunlangan ishlar</p>
+                <div class="stat-decoration">03</div>
+            </div>
+            <div class="stat-card stat-pink">
+                <div class="stat-top"><span>Natija</span><div>↗</div></div>
+                <h2 id="rateCount">0%</h2>
+                <p>Umumiy bajarilish</p>
+                <div class="stat-decoration">04</div>
+            </div>
+        </section>
+
+        <section class="board-heading">
+            <div>
+                <div class="section-label">ISH JARAYONI</div>
+                <h2>Loyiha taxtasi <span>✦</span></h2>
+                <p>Vazifalaringizni boshqaring va natijaga erishing.</p>
+            </div>
+            <div class="board-actions">
+                <select id="filterSelect">
+                    <option value="all">Barcha vazifalar</option>
+                    <option value="high">Yuqori muhimlik</option>
+                    <option value="medium">O‘rta muhimlik</option>
+                    <option value="low">Past muhimlik</option>
+                </select>
+                <button id="sortBtn">⇅ Saralash</button>
+                <button id="newColumnBtn" class="new-column">＋ Ustun</button>
+            </div>
+        </section>
+
+        <section class="board" id="board"></section>
+
+        <footer>
+            <span>© 2026 FLOWBOARD</span>
+            <span>G‘oyalar katta natijalarga olib boradi <b>✦</b></span>
+        </footer>
+    </main>
+</div>
+
+<div class="toast-container" id="toastContainer"></div>
+<script src="script.js"></script>
+</body>
+</html>
